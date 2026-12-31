@@ -31,3 +31,4 @@ Notes:
 - v2.4.69-3.24.3_1: Updated to httpd 2.4.69 on kernel528/alpine:3.24.3_1.
 - v2.4.69-3.24.3_3: Refreshed base to kernel528/alpine:3.24.3_3.
 - v2.4.69-3.24.4_1: Refreshed base to kernel528/alpine:3.24.4_1.
+- v2.4.69-3.25.1_1: Refreshed base to kernel528/alpine:3.25.1_1.
