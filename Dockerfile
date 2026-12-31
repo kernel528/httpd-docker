@@ -1,5 +1,5 @@
 # Based on https://github.com/docker-library/httpd/blob/master/2.4/alpine/Dockerfile
-FROM kernel528/alpine:3.24.4_1
+FROM kernel528/alpine:3.25.1_1
 
 LABEL maintainer=kernel528@gmail.com
 
@@ -98,6 +98,8 @@ RUN set -eux; \
 	\
 # see https://httpd.apache.org/download.cgi#verify
 	ddist 'httpd.tar.bz2.asc' "httpd/httpd-$HTTPD_VERSION.tar.bz2.asc"; \
+	# Avoid excessively slow GnuPG descriptor cleanup on hosts with huge limits.
+	ulimit -n 65536; \
 	export GNUPGHOME="$(mktemp -d)"; \
 	approvedKeysHome="$(mktemp -d)"; \
 	ddist 'httpd-keys' 'httpd/KEYS'; \
