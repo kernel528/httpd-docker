@@ -10,11 +10,11 @@
 ## Build, Test, and Development Commands
 - Build locally:
   ```sh
-  docker build -t kernel528/httpd:2.4.68-3.24.1_1 -f Dockerfile .
+  docker build -t kernel528/httpd:2.4.72-3.25.1_1 -f Dockerfile .
   ```
 - Run a container:
   ```sh
-  docker run -dit --rm --name httpd --hostname httpd -p 80:80 kernel528/httpd:2.4.68-3.24.1_1
+  docker run -dit --rm --name httpd --hostname httpd -p 80:80 kernel528/httpd:2.4.72-3.25.1_1
   ```
 - Verify version:
   ```sh
