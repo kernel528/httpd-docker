@@ -32,12 +32,12 @@ Refresh sequence: `alpine-docker` -> `httpd-docker` -> `www.kernelsanders.biz` -
 
 ## Build
 ```
-docker build -t kernel528/httpd:2.4.69-3.25.1_1 -f Dockerfile .
+docker build -t kernel528/httpd:2.4.72-3.25.1_1 -f Dockerfile .
 ```
 
 ## Run
 ```
-docker run -dit --rm --name httpd-docker --hostname httpd-docker -p 80:80 kernel528/httpd:2.4.69-3.25.1_1
+docker run -dit --rm --name httpd-docker --hostname httpd-docker -p 80:80 kernel528/httpd:2.4.72-3.25.1_1
 ```
 ```
 Open web browser to http://localhost
@@ -51,7 +51,7 @@ COPY ./my-httpd.conf /usr/local/apache2/conf/httpd.conf
 
 ## Custom content (htdocs)
 ```
-docker run -dit --rm --name httpd --hostname httpd -p 80:80 -v "$PWD/htdocs":/usr/local/apache2/htdocs/ kernel528/httpd:2.4.69-3.25.1_1
+docker run -dit --rm --name httpd --hostname httpd -p 80:80 -v "$PWD/htdocs":/usr/local/apache2/htdocs/ kernel528/httpd:2.4.72-3.25.1_1
 ```
 
 ## Authors
